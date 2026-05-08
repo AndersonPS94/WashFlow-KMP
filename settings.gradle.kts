@@ -1,4 +1,4 @@
-rootProject.name = "WaskFLow"
+rootProject.name = "WashFlow"
 enableFeaturePreview("TYPESAFE_PROJECT_ACCESSORS")
 
 pluginManagement {
